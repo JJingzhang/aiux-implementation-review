@@ -22,4 +22,7 @@ UE / UI 设计稿：[Figma 链接，至少一份]
 - [走查流程](./aiux-implementation-review/SKILL.md)
 - [设计规则](./aiux-implementation-review/references/aiux-shared-design-rules.md)
 
+<br>
+Produced by @Jing at 2026 Christmas🎄
+
 
