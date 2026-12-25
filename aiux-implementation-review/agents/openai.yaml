@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIUX · 研发实现走查"
+  short_description: "浏览真实研发网页，对比 UE/UI、组件库和体验白皮书，输出差异及复验结果"
+  default_prompt: "使用 $aiux-implementation-review 对照我提供的 UE/UI 和研发网页执行设计走查。"
