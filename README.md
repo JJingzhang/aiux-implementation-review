@@ -13,4 +13,4 @@
 - [走查流程](./aiux-implementation-review/SKILL.md)
 - [设计规则](./aiux-implementation-review/references/aiux-shared-design-rules.md)
 
-每个仓库包含独立的规则文件。更新规则时，直接编辑本仓库的 `references/aiux-shared-design-rules.md`。
+
